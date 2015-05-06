@@ -93,7 +93,7 @@
 #### Test ROS
     $ ssh clanton
     $ screen
-    $ source ~/ros_catkin_ws/install/setup.bash
+    $ source ~/ros_catkin_ws/install_isolated/setup.bash
     $ roscore
     may need `apt-get install python-netifaces`
 
