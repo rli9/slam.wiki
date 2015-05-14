@@ -33,7 +33,7 @@
     $ sudo echo "grst:5:respawn:/opt/cln/galileo/galileo_sketch_reset -v" >> mnt-loop/etc/inittab
     $ sudo umount image
 
-#### Setup initial Debian image
+#### Setup Debian image
 ###### chroot to new image 
     $ sudo mount -t proc proc mnt-loop/proc
     $ sudo mount -t sysfs sysfs mnt-loop/sys
@@ -97,5 +97,17 @@
     $ roscore
     may need `apt-get install python-netifaces`
 
+#### Install wifi 
+* Assume having Intel Advanced N + WiMAX 6250 PCIe card (connecting w/ antennas)
+* Login galileo board as root
+
+###### Prerequisites
+    $ apt-get install wireless-tools
+    $ apt-get install wpasupplicant
+
+###### Install driver and configure
+* Refer to https://wiki.debian.org/iwlwifi (Debian 7 "Wheezy" section)
+
 ## Reference
 * http://wiki.ros.org/IntelGalileo/Debian
+* https://wiki.debian.org/WiFi
