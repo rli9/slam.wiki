@@ -59,6 +59,12 @@
     # sudo apt-get update
     # sudo apt-get install python-pip python-nose python-imaging python-dev python-empy python-netifaces build-essential
     # pip install -U rosinstall
+> if error ImportError: No module named pkg_resources occurs. 
+
+> wget https://bitbucket.org/pypa/setuptools/raw/bootstrap/ez_setup.py -O - | python 
+
+> easy_install -U pip
+
     # pip install -U rosinstall-generator
     # pip install -U wstool
     # pip install -U rosdep
